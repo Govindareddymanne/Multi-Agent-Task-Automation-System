@@ -1,0 +1,19 @@
+# Environment files containing API keys
+.env
+.env.local
+**/.env
+**/.env.local
+
+# Virtual environment & Python cache
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated outputs & local database
+outputs/
+database/
+*.db
+
+# Streamlit local config
+.streamlit/
